@@ -318,12 +318,12 @@
     }
 
     .searchElement.active {
-       margin: 0 1rem;
+        margin: 0 1rem;
 
     }
-    
-    .boxSearch:has(.searchElement.active) .activateModebtn, 
-    .boxSearch:has(.searchElement.active) #menuIcon{
+
+    .boxSearch:has(.searchElement.active) .activateModebtn,
+    .boxSearch:has(.searchElement.active) #menuIcon {
         display: none;
     }
 
@@ -359,7 +359,7 @@
         max-width: 341px;
     }
 
-     #search.active {
+    #search.active {
         width: 240px;
     }
 
@@ -374,7 +374,8 @@
         justify-items: center;
         direction: rtl;
     }
-     #search.active {
+
+    #search.active {
         width: 200px;
     }
 }
@@ -384,7 +385,7 @@
         max-width: 285px;
     }
 
-     #search.active {
+    #search.active {
         width: 175px;
     }
 
@@ -402,6 +403,17 @@
 
 @media (max-width:300px) {
     #navHeader.active-menu {
-        right: 26px;
+        right: 20px;
+        top: 6.5rem;
+        padding: 15px;
+        width: 230px;
+    }
+
+    #categorybtn {
+        width: 200px;
+    }
+
+    #navHeader.active-menu ul li .submenu.active {
+        padding: 9px;
     }
 }
