@@ -1,7 +1,7 @@
 #main .About {
-    height: 626px;
     padding-top: 7rem;
     margin-top: 3.5rem;
+    margin-bottom: 5rem; 
 }
 
 .About .InfoAbout {

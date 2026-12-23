@@ -16,11 +16,15 @@ export async function loadMarkdownArticle(slug) {
     const markdown = await fileArticle.text();
     const html = marked.parse(markdown);
     const articletitle = article.title;
-    const createTileElement = document.createElement('h1');
+    const categoryFiled = article.categoryFiled;
+    const dateLetter = article.dateLetter;
+    const createTitleElement = document.createElement('h1');
     loadArticleEnhancer();
-
-    createTileElement.innerHTML = articletitle;
+    
+    createTitleElement.innerHTML = articletitle;
 
     document.querySelector('#articles-content').innerHTML = html;
     document.querySelector('#title-article-content').innerHTML = articletitle;
+    document.querySelector('#categoryNameFiled').innerHTML = categoryFiled;
+    document.querySelector('#dateLetter').innerHTML = dateLetter;
 }

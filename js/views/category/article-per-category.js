@@ -8,6 +8,9 @@ export async function loadArticlePerCategory(view) {
         if (view === 'algorithm') {
             articlesCategory = category.category === 'algorithm';
             return articlesCategory;
+        } else if (view === 'problemSolving') {
+            articlesCategory = category.category === 'problemSolving';
+            return articlesCategory;
         } else if (view === 'cSharp') {
             articlesCategory = category.category === 'cSharp';
             return articlesCategory;
@@ -39,7 +42,7 @@ export async function loadArticlePerCategory(view) {
             createArticle.innerHTML = `
             <a class="titleArticle" href="#" data-article="${article.slug}"><span>${article.title}</span></a>            
             <p class="descriptionArticle">${article.description}</p>
-            <a class="readArticle" href="#"><span>Read more</span></a>
+            <a class="readArticle" href="#" data-article="${article.slug}"><span>Read more</span></a>
         `;
             container.appendChild(createArticle);
         });

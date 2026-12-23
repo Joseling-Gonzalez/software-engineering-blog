@@ -7,14 +7,6 @@
     .searchElement input:focus-within {
         width: 710px;
     }
-
-    #main .home {
-        height: 950px;
-    }
-
-    #main .About {
-        height: 595px;
-    }
 }
 
 @media (max-width:990px) {
@@ -42,14 +34,6 @@
     .searchElement input:focus-within {
         width: 502px;
     }
-
-    #main .home {
-        height: 1069px;
-    }
-
-    #main .About {
-        height: 740px;
-    }
 }
 
 @media (max-width:750px) {
@@ -57,14 +41,15 @@
         max-width: 600px;
     }
 
-    #main .About {
-        height: 892px;
-    }
-
     .About .InfoAbout {
         flex-direction: column-reverse;
         row-gap: 2.6rem;
         column-gap: 0;
+    }
+
+    #main .category {
+        margin-top: 3.8rem;
+        padding-block: 6rem;
     }
 
     .NavAbout {
@@ -314,10 +299,6 @@
         max-width: 400px;
     }
 
-    #main .About {
-        height: 941px;
-    }
-
     .About .InfoAbout {
         row-gap: 2.1rem;
     }
@@ -333,18 +314,23 @@
     }
 
     #search.active {
-        width: 200px;
+        width: 280px;
     }
 
-    .hamburger .line {
-        height: 2.2px;
+    .searchElement.active {
+       margin: 0 1rem;
 
+    }
+    
+    .boxSearch:has(.searchElement.active) .activateModebtn, 
+    .boxSearch:has(.searchElement.active) #menuIcon{
+        display: none;
     }
 
     #hamburger-5.is-active .line:nth-child(1),
     #hamburger-5.is-active .line:nth-child(3) {
-        width: 23px;
-        margin: 13px auto;
+        width: 28px;
+        margin: 12px auto;
         height: 2.2px;
     }
 
@@ -373,14 +359,33 @@
         max-width: 341px;
     }
 
-    #main .About {
-        height: 960px;
+     #search.active {
+        width: 240px;
+    }
+
+    .categoriesFooter-elements ul {
+        gap: 0.10rem;
     }
 }
 
-@media (max-width: 365px) {
+@media(max-width:400px) {
+    .categoriesFooter-elements ul {
+        gap: 0.0rem;
+        justify-items: center;
+        direction: rtl;
+    }
+     #search.active {
+        width: 200px;
+    }
+}
+
+@media (max-width: 380px) {
     #wrap {
         max-width: 285px;
+    }
+
+     #search.active {
+        width: 175px;
     }
 
     .PhotoAbout img {
@@ -388,12 +393,9 @@
         height: 15rem;
     }
 
-    #main .About {
-        height: 1045px;
-        padding-top: 5rem;
-    }
-
     .categoriesFooter-elements ul {
         grid-template-columns: repeat(1, 1fr);
+        gap: 0.10rem;
+        justify-items: flex-start;
     }
 }

@@ -1,10 +1,22 @@
 [
     {
-        "slug": "algorithmic-thinking",
-        "title": "Algorithmic Thinking",
-        "category": "algorithm",
-        "date": "2026-08-22",
-        "file": "algorithms-thinking.md",
-        "description": "Algorithms has been a fundamental concept in computer science. Here you can read about key concepts and some ideas about how they apply to solve computational problems."
+        "slug": "logic",
+        "title": "Logic",
+        "category": "problemSolving",
+        "categoryFiled": "Problem Solving",
+        "date": "2026-12-22",
+        "dateLetter": "December 22",
+        "file": "logic.md",
+        "description": "Logic is a fundamental tool for solving problems. This article explores logic from a human perspective, using everyday situation as a starting point to understand computational logic."
+    },
+    {
+        "slug": "methologyProblemSolving",
+        "title": "Problem-Solving Methodology",
+        "category": "problemSolving",
+        "categoryFiled": "Problem Solving",
+        "date": "2026-12-22",
+        "dateLetter": "December 22",
+        "file": "methologyProblemSolving.md",
+        "description": "Having a methodology is important because it helps us create a path toward our desired goal. Before writing code, we first need to think about the problem we are facing."
     }
 ]

@@ -17,7 +17,7 @@ export async function loadRecentArticles() {
             createElement.innerHTML = `
             <a class="titleArticle" href="#" data-article="${article.slug}"><span>${article.title}</span></a>            
             <p class="descriptionArticle">${article.description}</p>
-            <a class="readArticle" href="#"><span>Read more</span></a>
+            <a class="readArticle" href="#" data-article="${article.slug}"><span>Read more</span></a>
         `;
 
             container.appendChild(createElement);

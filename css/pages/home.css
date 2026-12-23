@@ -1,15 +1,14 @@
 
 #main .home {
-    height: 860px;
     position: relative;
     display: grid;
     align-items: start;
     grid-template-columns: 2fr 1fr;
-    grid-template-rows: 0 auto 1fr;
-    grid-gap: 64px 96px;
+    /* grid-template-rows: 0 auto 1fr; */
     gap: 64px 96px;
     padding-top: 7rem;
     margin-top: 3.5rem;
+    margin-bottom: 5rem;    
 }
 
 section .titleHome {

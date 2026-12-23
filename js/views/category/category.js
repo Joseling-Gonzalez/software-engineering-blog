@@ -6,6 +6,8 @@ export async function loadCategory(view) {
 
     if (view === 'algorithm')
         response = await fetch('./view/category/algorithm.html');
+    else if (view === 'problemSolving')
+        response = await fetch('./view/category/problem-solving.html');
     else if (view === 'cSharp')
         response = await fetch('./view/category/csharp.html');
     else if (view === 'javascript')

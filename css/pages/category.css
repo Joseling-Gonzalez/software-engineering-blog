@@ -1,8 +1,7 @@
 #main .category {
-    height: 900px;
     position: relative;
-    padding-top: 7rem;
-    margin-top: 3.5rem;
+    margin-bottom: 5rem; 
+    padding-block: 10.7rem;
 }
 
 section .titleCategory {
@@ -15,9 +14,13 @@ section .titleCategory {
 
 .category #cArticles {
     display: grid;
-    grid-gap: 2rem;
+    gap: 2rem;
     align-items: start;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.category .articles-pending {
+    height: 100px;
 }
 
 #cArticles article {

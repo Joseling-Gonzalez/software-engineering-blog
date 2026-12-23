@@ -6,7 +6,7 @@ export function initTheme() {
     const iconSearch = document.getElementById('icon-searches');
     const iconGithub = document.getElementById('icon-github');
     const iconLinkedin = document.getElementById('icon-linkedin');
-    const iconInstagram = document.getElementById('icon-instagram');
+    // const iconInstagram = document.getElementById('icon-instagram');
 
     function fn_changeLogo(action) {
         logoChange.forEach(logo => {
@@ -33,7 +33,7 @@ export function initTheme() {
             iconSearch.src = './assets/icons/icon-search-white.svg';
             iconGithub.src = './assets/icons/icon-github-white.svg';
             iconLinkedin.src = './assets/icons/icon-linkedin-white.svg';
-            iconInstagram.src = './assets/icons/icon-instagram-white.svg';
+            // iconInstagram.src = './assets/icons/icon-instagram-white.svg';
 
         } else {
 
@@ -48,7 +48,7 @@ export function initTheme() {
             iconSearch.src = './assets/icons/icon-search.svg';
             iconGithub.src = './assets/icons/icon-github.svg';
             iconLinkedin.src = './assets/icons/icon-linkedin.svg';
-            iconInstagram.src = './assets/icons/icon-instagram.svg';
+            // iconInstagram.src = './assets/icons/icon-instagram.svg';
         }
     }
 

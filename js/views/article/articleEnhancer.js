@@ -4,5 +4,4 @@ export function loadArticleEnhancer() {
 
     header.classList.add('activeArticle');
     titleArticleContent.classList.add('activeArticle');
-
 }
