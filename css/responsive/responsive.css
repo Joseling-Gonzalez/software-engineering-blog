@@ -417,3 +417,19 @@
         padding: 9px;
     }
 }
+
+@media (max-width:300px) {
+    #navHeader.active-menu {
+        right: 29px;
+        width: 200px;
+    }
+
+    #categorybtn {
+        width: 200px;
+    }
+
+    #navHeader.active-menu ul li .submenu.active {
+        padding-top: 10px;
+        width: 100px;
+    }
+}
