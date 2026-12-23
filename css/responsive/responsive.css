@@ -401,7 +401,7 @@
     }
 }
 
-@media (max-width:300px) {
+@media (max-width:400px) {
     #navHeader.active-menu {
         right: 20px;
         top: 6.5rem;
@@ -410,7 +410,7 @@
     }
 
     #categorybtn {
-        width: 200px;
+        width: 230px;
     }
 
     #navHeader.active-menu ul li .submenu.active {
