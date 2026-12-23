@@ -399,3 +399,9 @@
         justify-items: flex-start;
     }
 }
+
+@media (max-width:300px) {
+    #navHeader.active-menu {
+        right: 26px;
+    }
+}
